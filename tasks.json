@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "task": "Buy Groceries for office only",
+    "description": "Buy milk, eggs, and bread from the store. This for office only",
+    "status": "todo",
+    "createdAt": "2026-06-08T13:41:17.176735",
+    "updatedAt": "2026-06-08T15:26:05.869269"
+  },
+  {
+    "id": 2,
+    "task": "Work on Documentation",
+    "description": "Work on the project documentation",
+    "status": "todo",
+    "createdAt": "2026-06-08T13:42:45.635125",
+    "updatedAt": "2026-06-08T13:42:45.635125"
+  },
+  {
+    "id": 3,
+    "task": "Create Automation",
+    "description": "I have to create an automation for the team.",
+    "status": "todo",
+    "createdAt": "2026-06-08T14:13:44.572114",
+    "updatedAt": "2026-06-08T14:13:44.572114"
+  },
+  {
+    "id": 4,
+    "task": "New deployment",
+    "description": "Create and automation for framer MCP.",
+    "status": "todo",
+    "createdAt": "2026-06-08T14:31:48.355918",
+    "updatedAt": "2026-06-08T14:31:48.355918"
+  }
+]
